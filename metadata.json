@@ -1,0 +1,6 @@
+{
+  "name": "THE STUDIO | 더 스튜디오",
+  "description": "더 스튜디오 반응형 웹 - 스튜디오 소개, 예약 안내, 블로그, 포토 갤러리 및 오시는 길",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
